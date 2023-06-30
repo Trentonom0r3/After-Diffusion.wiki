@@ -25,4 +25,4 @@
   - Will have more in the future, currently only used to change webUI URL.
  - Generate [Self Explanatory]
 
-
+- The Extension features a custom loading bar, which will appear and dynamically change behind the buttons when you start a generation. 
