@@ -16,7 +16,8 @@
        1. TXT2IMG
          - Just set the Source Layer to the Adjustment layer.
        2/3. IMG2IMG / IMG2IMG INPAINT
-         - Set to Input Layer, and the second drop-down in the layer control to 'Effects + Masks.'
+         - Set to Input Layer, and the second drop-down in the layer control to 'Masks.'
+         = Then, Set the Mask Layer control to the same layer as the input, but have it work with 'Effects+Masks'
        4. INPAINT SKETCH
          Step 1: Duplicate your input Layer.
          Step 2: Apply the Paint Effect to your duplicated layer.
