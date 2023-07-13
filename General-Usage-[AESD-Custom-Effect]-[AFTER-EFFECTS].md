@@ -32,3 +32,10 @@
  - Key-frame params, pick-whip to audio, etc. 
 
 3. Select the Layer you have the Effect Applied to and click the 'GENERATE' button in the CEP Extension.
+
+# Images
+
+![Screenshot 2023-07-13 045908](https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/9729c8f3-ebf9-46da-8515-823e8a31bdbe)
+![Screenshot 2023-07-13 045858](https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/32808271-4465-4b5c-b615-2066b40c6824)
+![Screenshot 2023-07-13 045851](https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/e5c63b8b-2443-46b2-8bde-221f0711d00e)
+![Screenshot 2023-07-13 045925](https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/deabaaf4-2ca8-4377-87f9-d7d9252dadd9)
