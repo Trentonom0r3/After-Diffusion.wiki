@@ -19,7 +19,11 @@
 
 ![overrides](https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/04ad7e68-941c-438e-9369-a3c4be3c4896)
 
- 2. Folders [Currently does nothing]
+ 2. Folders 
+  - This button opens the 'Grid Editor,' where you can create grids of your frames for generation to help with temporal coherence.
+
+![grids](https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/7904e63e-493b-4d98-bff9-4263bfa7a835)
+
  3. Models 
   - Shows all of your SD Models click on one to change to it.
 
