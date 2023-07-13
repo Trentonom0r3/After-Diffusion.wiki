@@ -3,6 +3,7 @@
 - [Grid Editor](#grid-editor)
 - [Simple Generation](#simple-gernation-example)
 - [Inpaint Sketch](#inpaint-sketch-example)
+- [Keyframing Parameters](#key-framing-parameters)
 
 ### Grid Editor
 
@@ -15,5 +16,10 @@ https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/9adb2afc-3673-4
 ### Inpaint Sketch Example
 
 https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/89b751da-7abf-4853-a769-ba50ab2057f9
+
+
+### Key-Framing Parameters
+
+https://github.com/Trentonom0r3/After-Diffusion/assets/130304830/d737120e-e594-4533-a101-dc2fa259ca3d
 
 
