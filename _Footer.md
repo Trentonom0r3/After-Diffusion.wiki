@@ -1,0 +1,1 @@
+Welcome to the After Diffusion [Wiki](https://github.com/Trentonom0r3/After-Diffusion/wiki)!
